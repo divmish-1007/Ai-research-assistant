@@ -15,11 +15,13 @@
   "type": "module",
   "dependencies": {
     "@langchain/google-genai": "^2.1.31",
+    "@langchain/tavily": "^1.2.0",
     "@types/cors": "^2.8.19",
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "langchain": "^1.4.4",
+    "tavily": "^2.0.0",
     "zod": "^4.4.3"
   },
   "devDependencies": {
